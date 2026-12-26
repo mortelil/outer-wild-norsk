@@ -51,8 +51,10 @@ jobs:
                   assert name in z.namelist()
           PY
           sha256sum *.zip *.tar.gz > SHA256SUMS.txt
-      - name: Lag utkast
+      - name: Last opp til eksisterende utkast
         run: |
           version=$(basename upload/*-kun-oversettelsen.zip | sed 's/^outer-wild-norsk-//;s/-kun-oversettelsen.zip$//')
           [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          gh release create "$version" upload/* --draft --target "$(jq -r .head_sha run.json)" --title "Outer Wilds på norsk $version" --notes "Norsk bokmål for Outer Wilds og Echoes of the Eye. Velg Windows eller Linux for installatøren. Har du allerede OWML, velg pakken med kun oversettelsen."
+          test "$(gh release view "$version" --json isDraft --jq .isDraft)" = true
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/$version" --jq .object.sha)" = "$(jq -r .head_sha run.json)"
+          gh release upload "$version" upload/*
