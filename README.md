@@ -13,3 +13,9 @@ Lukk spillet, pakk ut nedlastingen og åpne **Spill-pa-norsk**. Velg spillmappa 
 Installer [Interplanetary Polyglot](https://outerwildsmods.com/mods/interplanetarypolyglot/) i [Mod Manager](https://outerwildsmods.com/mod-manager/). Pakk ut **Kun oversettelsen** og legg mappa `mortelil.Norwegian` i `OWML/Mods`. Start spillet fra Mod Manager og velg **Norsk bokmål**.
 
 Uoffisiell AI-oversettelse for Steam-bygg 20230391. Du trenger egen spillkopi. [Meld en feil](https://github.com/mortelil/outer-wild-norsk/issues) · [Språkguide](SPRAKGUIDE.md) · [Rettigheter](LICENSE)
+
+## Skjermbilder
+
+![Hovedmenyen i Outer Wilds på norsk](skjermbilder/hovedmeny.png)
+
+![Norske instruksjoner ved oppvåkning](skjermbilder/oppvaakning.png)
