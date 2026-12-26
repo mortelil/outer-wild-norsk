@@ -1,0 +1,58 @@
+name: Klargjør utgivelse
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: Vellykket bygg fra installer.yml på main
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN: ${{ inputs.run }}
+    steps:
+      - name: Kontroller bygg og last ned pakkene
+        run: |
+          [[ "$RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GH_REPO/actions/runs/$RUN" > run.json
+          jq -e '.conclusion=="success" and .head_branch=="main" and .event=="push" and .path==".github/workflows/installer.yml"' run.json
+          gh run download "$RUN" -D builds
+          for dir in builds/outer-wild-installer-{windows-latest,ubuntu-22.04}; do
+            (cd "$dir" && sha256sum -c SHA256SUMS.txt)
+          done
+      - name: Kontroller at begge installatørene inneholder samme mod som den manuelle pakken
+        run: |
+          mkdir upload
+          cp builds/*ubuntu*/*.tar.gz builds/*ubuntu*/*.zip builds/*windows*/*windows-x64.zip upload/
+          cd upload
+          python - <<'PY'
+          import json, tarfile, zipfile
+          from pathlib import Path
+          def one(pattern):
+              path, = Path('.').glob(pattern)
+              return path
+          with zipfile.ZipFile(one('*kun-oversettelsen.zip')) as manual, zipfile.ZipFile(one('*windows-x64.zip')) as win, tarfile.open(one('*linux-x64.tar.gz')) as lin:
+              assert manual.testzip() is None and win.testzip() is None
+              for file in manual.namelist():
+                  if file.startswith('mortelil.Norwegian/'):
+                      name='Outer-Wild-Norsk/_internal/bundle/payload/OWML/Mods/'+file
+                      assert manual.read(file)==win.read(name)==lin.extractfile(name).read()
+              version=json.loads(manual.read('mortelil.Norwegian/manifest.json'))['version']
+              assert all(p.name.startswith('outer-wild-norsk-v'+version+'-') for p in Path('.').iterdir())
+          with zipfile.ZipFile(one('*gui-kilder.zip')) as z:
+              assert z.testzip() is None
+              for name in ('installer/shared/app.py','installer/outer.py','installer/package.py','installer/data/assembly.patch','qtbase-source.tar.gz'):
+                  assert name in z.namelist()
+          PY
+          sha256sum *.zip *.tar.gz > SHA256SUMS.txt
+      - name: Lag utkast
+        run: |
+          version=$(basename upload/*-kun-oversettelsen.zip | sed 's/^outer-wild-norsk-//;s/-kun-oversettelsen.zip$//')
+          [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh release create "$version" upload/* --draft --target "$(jq -r .head_sha run.json)" --title "Outer Wilds på norsk $version" --notes "Norsk bokmål for Outer Wilds og Echoes of the Eye. Velg Windows eller Linux for installatøren. Har du allerede OWML, velg pakken med kun oversettelsen."
