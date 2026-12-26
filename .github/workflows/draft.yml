@@ -24,7 +24,7 @@ jobs:
           jq -e '.conclusion=="success" and .head_branch=="main" and .event=="push" and .path==".github/workflows/installer.yml"' run.json
           gh run download "$RUN" -D builds
           for dir in builds/outer-wild-installer-{windows-latest,ubuntu-22.04}; do
-            (cd "$dir" && sha256sum -c SHA256SUMS.txt)
+            (cd "$dir" && tr -d '\r' < SHA256SUMS.txt | sha256sum -c -)
           done
       - name: Kontroller at begge installatørene inneholder samme mod som den manuelle pakken
         run: |
