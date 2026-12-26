@@ -1,0 +1,7 @@
+__pycache__/
+installer/bundle/
+installer/inputs/
+installer/build/
+installer/native/
+installer/*.spec
+dist/

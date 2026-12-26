@@ -1,0 +1,9 @@
+{
+ "filename":"Norwegian.dll",
+ "uniqueName":"mortelil.Norwegian",
+ "name":"Norsk bokmål",
+ "author":"mortelil",
+ "version":"0.2.0",
+ "owmlVersion":"2.16.4",
+ "dependencies":["xen.LocalizationUtility"]
+}

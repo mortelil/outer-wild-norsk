@@ -1,0 +1,123 @@
+{
+  "0Harmony.dll": {
+    "sha256": "11894621884bc57a0a023ff8bbe77e78c2c18a9ef496c0f7d35506e64ba32445",
+    "member": "0Harmony.dll"
+  },
+  "Assembly-CSharp.dll": {
+    "sha256": "23fcc13113e24410143b3b7df12cd24c79602d25bb707f3e4e9351367621068a",
+    "original": "0ef96f7ff2c37ff95012bb881c760c28e0fa2f60731945c61b7cc6b30deace87"
+  },
+  "Autofac.dll": {
+    "sha256": "bc7aee31320d3ad569fd26548f4ea748d2d60d995c91b9824cb1ed31c5141e8f",
+    "member": "Autofac.dll"
+  },
+  "Mono.Cecil.Mdb.dll": {
+    "sha256": "570a437dea0271d1d5c8b7d6a408b0b2635bdb0e8b8d5051878f3e7fca087f89",
+    "member": "Mono.Cecil.Mdb.dll"
+  },
+  "Mono.Cecil.Pdb.dll": {
+    "sha256": "50a1a1a79dc86fcfb8b51249b5325a10dd93d193c52999cf6775d25030a4e606",
+    "member": "Mono.Cecil.Pdb.dll"
+  },
+  "Mono.Cecil.Rocks.dll": {
+    "sha256": "842e09959084eda733aab1a5354d7af79e29594f4d8b91c8792103e5c755ed9b",
+    "member": "Mono.Cecil.Rocks.dll"
+  },
+  "Mono.Cecil.dll": {
+    "sha256": "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+    "member": "Mono.Cecil.dll"
+  },
+  "MonoMod.Backports.dll": {
+    "sha256": "6db3486eb3bfc458c770d61a1391569000cd871dcc7160fb3da2cbfe8d98601a",
+    "member": "MonoMod.Backports.dll"
+  },
+  "MonoMod.Core.dll": {
+    "sha256": "38999d437b9adf2b936710912b4f4fa7cbb32abb1c545bc0aba4ffa9bab2b7fe",
+    "member": "MonoMod.Core.dll"
+  },
+  "MonoMod.ILHelpers.dll": {
+    "sha256": "20df341949b81662e09787e42b66ac3fea601d4cf4b717294f2d72a80860e4ec",
+    "member": "MonoMod.ILHelpers.dll"
+  },
+  "MonoMod.Iced.dll": {
+    "sha256": "a0dc27fd50f032367df1147506cc0a202ed174d885203d91cfd5898db1f643c6",
+    "member": "MonoMod.Iced.dll"
+  },
+  "MonoMod.RuntimeDetour.dll": {
+    "sha256": "8bb0cca83049093e618fa947115a109389883efeae4c4b0d3851e75b97620cb9",
+    "member": "MonoMod.RuntimeDetour.dll"
+  },
+  "MonoMod.Utils.dll": {
+    "sha256": "0f2c42c98a7251947fcd7a09b834f4d08eb75c897ca5f25f074e272f01817b94",
+    "member": "MonoMod.Utils.dll"
+  },
+  "NAudio-Unity.dll": {
+    "sha256": "a92e83ad1a3e0a87f9f14c5e71bd6c0cf9348dd0c5ef00af7f66e396f34a8b80",
+    "member": "NAudio-Unity.dll"
+  },
+  "OWML.Abstractions.dll": {
+    "sha256": "57d3fd8fe383491aadd212c74e76657548f9e11e0c3e2072bd37159120e3a383",
+    "member": "OWML.Abstractions.dll"
+  },
+  "OWML.Common.dll": {
+    "sha256": "e5eedc6eac549411fcde3f11395fda7b94c68e0fad3b8c6d60e647a78b9114b8",
+    "member": "OWML.Common.dll"
+  },
+  "OWML.DefaultConfig.json": {
+    "sha256": "175a1ec181b6643ab03cb214a85c41bf10c4b0bc728b3cd3c785792a3d2d4ee9",
+    "member": "OWML.DefaultConfig.json"
+  },
+  "OWML.Logging.dll": {
+    "sha256": "c74e6b2605eb03f4a6967a56b220b948acf122bb3c719733e7aa8181cbe6c56d",
+    "member": "OWML.Logging.dll"
+  },
+  "OWML.Manifest.json": {
+    "sha256": "c826e949a4681f8d6a33ecf89a7979cc9fc20c8a4e26f23f61606572ea9f5ee4",
+    "member": "OWML.Manifest.json"
+  },
+  "OWML.ModHelper.Assets.dll": {
+    "sha256": "638a2c7a553512cc0c4044ea5327a4d0874bc7b3f4a3e63c7f9c01f4c197a79c",
+    "member": "OWML.ModHelper.Assets.dll"
+  },
+  "OWML.ModHelper.Events.dll": {
+    "sha256": "d33d0a95a668479758905c61038a65f54b61bdde49d8a4a345fb047e83a97238",
+    "member": "OWML.ModHelper.Events.dll"
+  },
+  "OWML.ModHelper.Input.dll": {
+    "sha256": "609a109e4611777f5a8477dbe7f6bfbfad6e5b5a8b9c03094ce612c4ee600215",
+    "member": "OWML.ModHelper.Input.dll"
+  },
+  "OWML.ModHelper.Interaction.dll": {
+    "sha256": "ad752ab05c14c1f0d0a7dbc4bc702c129f2e19239ff8df80e45989ce84ddaf03",
+    "member": "OWML.ModHelper.Interaction.dll"
+  },
+  "OWML.ModHelper.Menus.dll": {
+    "sha256": "9660d9a3172010c165f4bb32bc9c3119bc1892616ef97b0856c1a4c25f83d3d7",
+    "member": "OWML.ModHelper.Menus.dll"
+  },
+  "OWML.ModHelper.dll": {
+    "sha256": "cef8988663c55c1ccee60a41db12ac4f6446bc34f51bb74ca679dc8f3e6f5975",
+    "member": "OWML.ModHelper.dll"
+  },
+  "OWML.ModLoader.dll": {
+    "sha256": "4ca681104122eb22b000311b18680c75e51d5cfc2de016eb4c18baac096910fe",
+    "member": "OWML.ModLoader.dll"
+  },
+  "OWML.Utils.dll": {
+    "sha256": "62594bd66448b349b07a719b996168d037fbc3a2f0839c895d845906012b1444",
+    "member": "OWML.Utils.dll"
+  },
+  "System.ValueTuple.dll": {
+    "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
+    "member": "System.ValueTuple.dll"
+  },
+  "game-versions.json": {
+    "sha256": "578fce14e5327a7bedf4e4b82b81e3d4b3b1b65988b94d2d7ade134b8fc5f74d",
+    "member": "game-versions.json"
+  },
+  "mscorlib.dll": {
+    "sha256": "6b226d4b6bc520438f81a45cb478b0d13d2187ed679936bf9a2b82978198511c",
+    "original": "184f3a9c4524db4bff81ef50b93441c6a5255397e6b78ee219f8c0b193daa2ee",
+    "member": "lib/mscorlib.dll"
+  }
+}

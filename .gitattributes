@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.patch binary
+*.dll binary
+*.zip binary
+*.xml binary
